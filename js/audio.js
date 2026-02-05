@@ -2,7 +2,7 @@ export class AudioPlayer {
     constructor() {
         this.audio = new Audio();
         // Placeholder URL - User needs to replace this
-        this.audio.src = 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3';
+        this.audio.src = './assets/audio_1.mp3';
         this.audio.loop = true;
     }
 
